@@ -1,0 +1,408 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aqua;
+}
+
+/* header */
+.header {
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    position: fixed;
+    background-color: rgba(163, 163, 163, 0.534);
+}
+
+.log {
+    width: 30%;
+}
+
+.logo img {
+
+    width: 80px;
+    height: 55px;
+    border-radius: 50%;
+
+}
+
+.nav {
+    width: 40%;
+}
+
+.nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    background-color: blue;
+
+}
+
+.nav ul li a:hover {
+    color: red;
+    background-color: aliceblue;
+    cursor: pointer;
+
+}
+
+/* home */
+.home {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../closeup-of-a-young-doctor-in-medical-lab-coat-with-stethoscope-concept-background_11428058.jpg!bw700);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    color: blue;
+
+
+}
+
+.home .span::after {
+    content: "";
+    border-right: 1px solid white;
+    animation: type 4s infinite;
+
+}
+
+@keyframes type {
+    0% {
+        content: "I";
+    }
+
+    10% {
+        content: "IB";
+    }
+
+    15% {
+        content: "IBN";
+    }
+
+    20% {
+        content: "IBN S";
+    }
+
+    25% {
+        content: "IBN SI";
+    }
+
+    30% {
+        content: "IBN SIN";
+    }
+
+    35% {
+        content: "IBN SINA";
+    }
+
+    40% {
+        content: "IBN SINA L";
+    }
+
+    45% {
+        content: "IBN SINA LA";
+    }
+
+    50% {
+        content: "IBN SINA LAB";
+    }
+
+    55% {
+        content: "IBN SINA LA";
+    }
+
+    60% {
+        content: "IBN SINA L";
+    }
+
+    65% {
+        content: "IBN SINA";
+    }
+
+    70% {
+        content: "IBN SIN";
+    }
+
+    75% {
+        content: "IBN SI";
+    }
+
+    80% {
+        content: "IBN S";
+    }
+
+    85% {
+        content: "IBN";
+    }
+
+    90% {
+        content: "IB";
+    }
+
+    95% {
+        content: "I";
+    }
+
+    100 {
+        content: "";
+    }
+}
+
+/* about */
+.home1 {
+    padding: 10px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: darkseagreen;
+
+}
+
+.home1 .text1 h2 {
+    color: blue;
+    font-size: 30px;
+}
+
+.home1 .text1 p {
+    line-height: 50px;
+    width: 500px;
+
+
+
+
+}
+
+.home1 .text1 p::first-letter {
+    color: blue;
+    font-size: 25px;
+}
+
+.text2 img {
+    margin-top: 50px;
+    height: 400px;
+    box-shadow: 5px 5px 2px red;
+}
+
+/* analysis */
+.analysis {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    width: 100%;
+    height: 100vh;
+    background-color: aqua;
+}
+
+.analysis1 {
+    position: relative;
+    transform: scale(1.2);
+    transition: all 0.5s;
+
+
+}
+
+.analysis1 img {
+    width: 400px;
+    height: 500px;
+    padding-top: 150px;
+
+}
+
+.analysis2 {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+
+    top: 200px;
+    left: 70px;
+    padding: 10px;
+    overflow: hidden;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+
+.analysis2 p {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    padding: 10px;
+
+
+}
+
+.analysis button {
+    width: 80px;
+    height: 40px;
+    border-radius: 5px;
+    margin-left: 70px;
+    font-size: 15px;
+    background-color: blue;
+
+
+}
+
+.analysis1:hover {
+    transform: scale(1.0);
+
+}
+
+.analysis1:hover .analysis2 {
+    opacity: 1;
+    transform: scale(1.0);
+    transform: rotate(360deg);
+    border-radius: 10px;
+    background-color: rgba(163, 163, 163, 0.534);
+
+
+
+}
+
+.analysis1:hover button {
+    color: red;
+    background-color: white;
+}
+
+/* contact */
+.contact {
+    width: 60%;
+    border: 1px solid red;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 100px auto;
+    color: red;
+    background-color: aquamarine;
+}
+
+.contact1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact2 input,
+.contact3 input,
+.contact4 input {
+    height: 40px;
+}
+
+.contact2 input,
+.contact3 input,
+.contact4 input,
+.contact5 textarea {
+    width: 100%;
+    margin-block: 10px;
+    border-radius: 10px;
+    border: 1px solid grey;
+    padding: 18px;
+}
+
+.contact2 input:hover,
+.contact3 input:hover,
+.contact4 input:hover,
+.contact5 textarea:hover {
+    border-radius: 20px;
+    border: 1px solid red;
+    box-shadow: 2px 2px 2px red;
+}
+
+.contact2,
+.contact3 {
+    width: 49%;
+}
+
+/* footer */
+.bar {
+    background-color: aquamarine;
+}
+
+.down {
+    text-align: center;
+    padding: 10px;
+}
+
+.down i {
+    color: red;
+}
+
+.down1 {
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.down1 .icon10:hover {
+    color: white;
+}
+
+
+.down2 {
+    position: fixed;
+    right: 30px;
+    bottom: 100px;
+
+}
+
+.icon20 {
+    font-size: 30px;
+    color: blue;
+    text-shadow: 2px 2px 2px black;
+
+
+}
+
+.icon20:hover {
+    color: red;
+    text-shadow: 2px 2px 2px black;
+}
+
+.add {
+    text-align: center;
+}
+
+.add address {
+    font-size: 20px;
+    color: blue;
+}
+
+.ttt {
+    text-align: center;
+}
+
+.add11 {
+    padding: 10px;
+    margin-right: 70px;
+    color: black;
+    width: 50px;
+    animation: bebo 1s infinite;
+
+}
+
+@keyframes bebo {
+    from {
+        width: 50px;
+    }
+
+    to {
+        width: 70px;
+    }
+
+}
